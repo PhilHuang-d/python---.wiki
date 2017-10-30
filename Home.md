@@ -40,7 +40,7 @@ path = r'E:\16班基础\5高级专题\test.txt'
 " f = open(path,'w') "
 
 
-# <class '_io.TextIOWrapper'>  文件类 / 流类
+##<class '_io.TextIOWrapper'>  文件类 / 流类
 
 
 ### 操作
